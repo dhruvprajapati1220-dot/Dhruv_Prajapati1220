@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dhruv-prajapati1220.vercel.app/sitemap.xml
